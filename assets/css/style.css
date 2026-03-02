@@ -1,0 +1,454 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+}
+
+
+.container {
+    max-width: 1320px;
+    margin: auto;
+}
+
+
+.position-r {
+    position: relative;
+}
+
+.position-ab {
+    position: absolute;
+}
+
+.align-content {
+    align-items: center;
+}
+
+.justify-sb {
+    justify-content: space-between;
+}
+
+.head-sec {
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.4)), url(../image/netflix-img.jpg)
+}
+
+.heading {
+    padding: 0 25px;
+}
+
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+:root {
+    --font-: 'Netflix Font' sans-serif;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.all-center {
+    justify-content: center;
+    align-items: center;
+}
+
+.txt-center {
+    text-align: center;
+}
+
+.col-1 {
+    width: 8.33%;
+}
+
+.col-2 {
+    width: 16.66%;
+}
+
+.col-3 {
+    width: 25%;
+}
+
+.col-4 {
+    width: 33.33%;
+}
+
+.col-5 {
+    width: 41.66%;
+}
+
+.col-6 {
+    width: 50%;
+}
+
+.col-7 {
+    width: 58.33%;
+}
+
+.col-8 {
+    width: 66.66%;
+}
+
+.col-9 {
+    width: 75%;
+}
+
+.col-10 {
+    width: 83.33%;
+}
+
+.col-11 {
+    width: 91.66%;
+}
+
+.col-12 {
+    width: 100%;
+}
+
+.eng-btn {
+    font-family: var(--font-);
+    font-size: 18px;
+    font-weight: 400;
+    padding: 3px 10px;
+    text-decoration: none;
+    background-color: transparent;
+    border: 1px solid rgb(126, 126, 126);
+    border-radius: 5px;
+}
+
+.eng-btn a {
+    text-decoration: none;
+    color: white;
+    font-family: var(--font-family);
+}
+
+.eng-btn i {
+    color: white;
+    font-size: 17px;
+}
+
+.sign-btn {
+    color: white;
+    background-color: #e50914;
+    border-radius: 5px;
+    padding: 7px 9px;
+    font-size: 15px;
+    border: none;
+    font-weight: 600;
+    margin-left: 5px;
+    font-family: var(--font-);
+}
+
+.header-main-content h1 {
+    max-width: 640px;
+    color: #ffffff;
+    font-size: 65px;
+    text-align: center;
+    margin-top: 150px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.header-main-content h3 {
+    color: white;
+    margin-left: 200px;
+    margin-top: 25px;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.header-main-content p {
+    color: white;
+    margin-top: 35px;
+    margin-left: 35px;
+    font-weight: 400;
+    font-size: 19px;
+}
+
+.email {
+    margin-top: 15px;
+    padding-top: 17px;
+    padding-bottom: 17px;
+    padding-right: 200px;
+    padding-left: 20px;
+    font-size: 15px;
+    background-color: #000000a9;
+    border-radius: 5px;
+    border: 1px solid #636c7a;
+    color: white;
+}
+
+.email input {
+    color: rgb(255, 255, 255);
+    border: none;
+    outline: none;
+    background-color: transparent;
+    font-size: 20px;
+}
+
+.start-btn {
+    padding: 9px 35px 15px 48px;
+    ;
+    border-radius: 8px;
+    border: none;
+    color: white;
+    background-color: #e50914;
+    font-size: 25px;
+    font-weight: 600;
+    margin-left: 5px;
+}
+
+
+
+.trend-tittle h2 {
+    color: white;
+    font-family: var(--font-);
+    font-size: 28px;
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
+
+.trend-img img {
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s linear;
+}
+
+.trend-img img:hover {
+    transform: translateY(-10px);
+}
+
+.main-section {
+    background-color: #070b19;
+}
+
+.trend-img h2 {
+    color: rgb(0, 0, 0);
+    position: absolute;
+    left: 0px;
+    bottom: -15px;
+    font-size: 120px;
+    font-weight: 700;
+    -webkit-text-stroke: 0.15rem rgb(255, 255, 255);
+    text-shadow: 0 0 1.5rem rgba(0, 0, 0, 0.5);
+}
+
+.trend-img .two {
+    color: rgb(0, 0, 0);
+    position: absolute;
+    left: 230px;
+    bottom: -10px;
+    font-size: 120px;
+    font-weight: 700;
+    -webkit-text-stroke: 0.15rem rgb(255, 255, 255);
+    text-shadow: 0 0 1.5rem rgba(0, 0, 0, 0.5);
+}
+
+.trend-img .three {
+    color: rgb(0, 0, 0);
+    position: absolute;
+    left: 450px;
+    bottom: -10px;
+    font-size: 120px;
+    font-weight: 700;
+    -webkit-text-stroke: 0.15rem rgb(255, 255, 255);
+    text-shadow: 0 0 1.5rem rgba(0, 0, 0, 0.5);
+}
+
+.trend-img .four {
+    color: rgb(0, 0, 0);
+    position: absolute;
+    left: 670px;
+    bottom: -10px;
+    font-size: 120px;
+    font-weight: 700;
+    -webkit-text-stroke: 0.15rem rgb(255, 255, 255);
+    text-shadow: 0 0 1.5rem rgba(0, 0, 0, 0.5);
+}
+
+.trend-img .five {
+    color: rgb(0, 0, 0);
+    position: absolute;
+    left: 885px;
+    bottom: -10px;
+    font-size: 120px;
+    font-weight: 700;
+    -webkit-text-stroke: 0.15rem rgb(255, 255, 255);
+    text-shadow: 0 0 1.5rem rgba(0, 0, 0, 0.5);
+}
+
+.trend-img .six {
+    color: rgb(0, 0, 0);
+    position: absolute;
+    left: 1110px;
+    bottom: -10px;
+    font-size: 120px;
+    font-weight: 700;
+    -webkit-text-stroke: 0.15rem rgb(255, 255, 255);
+    text-shadow: 0 0 1.5rem rgba(0, 0, 0, 0.5);
+}
+
+.more-reason {
+    background-color: #070b19;
+
+}
+
+.more-reason-tittle {
+    color: white;
+    font-size: 20px;
+    padding-top: 50px;
+    padding-bottom: 25px;
+}
+
+.box-1 {
+    background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+    color: white;
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    border-radius: 15px;
+    padding-top: 25px;
+    margin: 0 10px;
+    padding-bottom: 150px;
+    position: relative;
+}
+
+.box-1 h2 {
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+.box-1 p {
+    color: #828393;
+    margin-left: 20px;
+    font-size: 17px;
+}
+
+.box-1 img {
+    position: absolute;
+    bottom: 30px;
+    right: 35px;
+}
+
+
+.question {
+    background-color: #070b19;
+    /* height: 900px; */
+}
+
+.sec-tittle {
+    text-align: center;
+}
+
+.sec-tittle h2 {
+    color: white;
+    font-size: 30px;
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+
+.btn-box1 {
+    color: white;
+    font-size: 25px;
+    background-color: #2d2d2d;
+    padding: 24px 20px 24px 20px;
+    margin-top: 10px;
+}
+
+.btn-box1 i {
+    margin-left: 1060px;
+}
+
+.sec-tittle p {
+    text-align: center;
+    font-size: 20px;
+    color: white;
+    margin: 15px 0;
+}
+
+.foot-page {
+    background-color: #070b19;
+}
+
+.foot-tittle p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 18px;
+    padding: 50px 0 40px 0;
+}
+
+.foot-tittle a {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 18px;
+}
+
+.link {
+    display: block;
+
+}
+
+.link a {
+    margin-bottom: 15px;
+    /* font-size: ; */
+}
+
+.d-block {
+    display: block;
+}
+
+.footTitle p{
+    padding-top: 70px;
+    color:  rgba(255, 255, 255, 0.7);
+    margin-bottom: 30px;
+}
+
+.footTitle span{
+    text-decoration: underline;
+    color:  rgba(255, 255, 255, 0.7);
+
+}
+.aboutFoot ul li{
+    color: rgba(255, 255, 255, 0.7);
+    list-style: none;
+    text-decoration: underline;
+    margin: 15px 0 ;
+    
+    font-size: 14px;
+}
+
+.eng-btnlast{
+     font-family: var(--font-);
+    font-size: 18px;
+    font-weight: 400;
+    padding: 2px 8px;
+    text-decoration: none;
+    background-color: transparent;
+    border: 1px solid rgb(126, 126, 126);
+    border-radius: 5px;
+    margin: 15px 0;
+}
+
+.eng-btnlast a {
+    text-decoration: none;
+    color: white;
+    font-family: var(--font-family);
+}
+
+.eng-btnlast i {
+    color: white;
+    font-size: 17px;
+}
+
+
+.net-india{
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 15px;
+    margin: 20px 0;
+}
+
+.last{
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    padding-bottom: 120px;
+}
